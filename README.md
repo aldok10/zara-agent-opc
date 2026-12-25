@@ -1,5 +1,7 @@
 # Zara — OpenCode agent config + memory MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aldok10-zara-agent-opc-d0c5c41c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aldok10-zara-agent-opc-d0c5c41c)
+
 Config repo for Zara on OpenCode V2. It ships agents, commands, skills, instructions
 and a Rust MCP server (`zmem-mcp`) that provides persistent memory and a searchable
 engineering knowledge base.
